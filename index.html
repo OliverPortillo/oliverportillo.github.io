@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oliver Portillo | IT, Backend, Datos & Industria 4.0</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            accent: '#2563eb'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 font-sans">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/80 dark:bg-slate-950/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-bold text-lg tracking-tight text-slate-900 dark:text-white">
+        Oliver<span class="text-blue-600">.dev</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#sobre-mi" class="hover:text-blue-600 dark:hover:text-blue-400" data-es="Sobre mí" data-en="About">Sobre mí</a>
+        <a href="#proyectos" class="hover:text-blue-600 dark:hover:text-blue-400" data-es="Proyectos" data-en="Projects">Proyectos</a>
+        <a href="#experiencia" class="hover:text-blue-600 dark:hover:text-blue-400" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
+        <a href="#habilidades" class="hover:text-blue-600 dark:hover:text-blue-400" data-es="Habilidades" data-en="Skills">Habilidades</a>
+        <a href="#contacto" class="hover:text-blue-600 dark:hover:text-blue-400" data-es="Contacto" data-en="Contact">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="langToggle" class="px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          EN
+        </button>
+        <button id="themeToggle" aria-label="Toggle dark mode" class="p-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition text-sm">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- Hero -->
+    <section class="py-16 sm:py-24">
+      <p class="text-sm font-semibold text-blue-600 dark:text-blue-400 mb-3"
+         data-es="Querétaro, Qro., México • Disponible para proyectos y roles remotos/híbridos"
+         data-en="Querétaro, Qro., Mexico • Open to remote & hybrid roles">
+        Querétaro, Qro., México • Disponible para proyectos y roles remotos/híbridos
+      </p>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
+        Oliver Francisco Portillo González
+      </h1>
+      <p class="text-xl sm:text-2xl text-slate-600 dark:text-slate-300 font-medium mb-6 max-w-3xl"
+         data-es="Consultor de TI e Integración de Sistemas | Soluciones Backend, Ingeniería de Datos e Industria 4.0 (IIoT)"
+         data-en="IT & Systems Integration Consultant | Backend Solutions, Data Engineering & Industry 4.0 (IIoT)">
+        Consultor de TI e Integración de Sistemas | Soluciones Backend, Ingeniería de Datos e Industria 4.0 (IIoT)
+      </p>
+      <p class="text-slate-600 dark:text-slate-400 max-w-2xl mb-8 leading-relaxed"
+         data-es="Conecto datos de piso de producción y sistemas empresariales con soluciones escalables en Python, SQL, Ignition, HighByte y Power BI para reducir costos operativos y convertir datos en decisiones."
+         data-en="I connect shop-floor and enterprise systems through scalable Python, SQL, Ignition, HighByte, and Power BI solutions to reduce vendor costs and turn data into actionable decisions.">
+        Conecto datos de piso de producción y sistemas empresariales con soluciones escalables en Python, SQL, Ignition, HighByte y Power BI para reducir costos operativos y convertir datos en decisiones.
+      </p>
+
+      <div class="flex flex-wrap gap-3">
+        <a href="#proyectos"
+           class="px-5 py-2.5 rounded-lg bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700 transition shadow-sm"
+           data-es="Ver proyectos" data-en="View projects">
+          Ver proyectos
+        </a>
+        <a id="cvLink"
+           href="https://drive.google.com/file/d/1UNVYrtjf7jw65-H_bleIGamQgfrdcTgq/view"
+           target="_blank" rel="noopener noreferrer"
+           class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 font-semibold text-sm hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+           data-es="Descargar CV (PDF)" data-en="Download Resume (PDF)">
+          Descargar CV (PDF)
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="sobre-mi" class="py-12 border-t border-slate-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white" data-es="Sobre mí" data-en="About Me">Sobre mí</h2>
+      <p class="text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl"
+         data-es="Ingeniero en Tecnologías de la Información con más de 8 años de experiencia en Mabe MPT Electrónica liderando integración de sistemas, optimización de bases de datos SQL, automatización de procesos y proyectos de Industria 4.0. Actualmente curso el Bootcamp de Analista de Datos en TripleTen (término previsto mayo 2027) para seguir fortaleciendo mi perfil hacia Backend, Full Stack y Analítica de Datos."
+         data-en="IT Engineer with over 8 years of experience at Mabe MPT Electrónica leading systems integration, SQL database optimization, process automation, and Industry 4.0 initiatives. Currently pursuing the Data Analyst Bootcamp at TripleTen (expected May 2027) to expand my impact across Backend, Full Stack, and Data Analytics.">
+        Ingeniero en Tecnologías de la Información con más de 8 años de experiencia en Mabe MPT Electrónica liderando integración de sistemas, optimización de bases de datos SQL, automatización de procesos y proyectos de Industria 4.0. Actualmente curso el Bootcamp de Analista de Datos en TripleTen (término previsto mayo 2027) para seguir fortaleciendo mi perfil hacia Backend, Full Stack y Analítica de Datos.
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="proyectos" class="py-12 border-t border-slate-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold mb-2 text-slate-900 dark:text-white" data-es="Casos de Estudio y Proyectos" data-en="Case Studies & Projects">Casos de Estudio y Proyectos</h2>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mb-8"
+         data-es="Ejemplos representativos sin información confidencial."
+         data-en="Representative case studies with no confidential company data.">
+        Ejemplos representativos sin información confidencial.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Project 1 -->
+        <article class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400"
+                  data-es="Industria 4.0 • 1er Lugar Global" data-en="Industry 4.0 • 1st Place Worldwide">
+              Industria 4.0 • 1er Lugar Global
+            </span>
+            <h3 class="text-lg font-bold mt-2 mb-2 text-slate-900 dark:text-white"
+                data-es="Almacenes Inteligentes & Integración OT/IT" data-en="Smart Warehouse & OT/IT Integration">
+              Almacenes Inteligentes & Integración OT/IT
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed"
+               data-es="Integración de datos provenientes de sistemas aislados hacia bases de datos SQL y dashboards operativos usando Ignition y HighByte, reduciendo gasto en consultoría externa y apoyando implementaciones SAP MES."
+               data-en="Integrated isolated shop-floor system data into SQL databases and operational dashboards using Ignition and HighByte, cutting external vendor spend while supporting SAP MES rollouts.">
+              Integración de datos provenientes de sistemas aislados hacia bases de datos SQL y dashboards operativos usando Ignition y HighByte, reduciendo gasto en consultoría externa y apoyando implementaciones SAP MES.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">Ignition</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">HighByte</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">SQL Server</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">SAP MES</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400"
+                  data-es="Backend & ETL" data-en="Backend & ETL">
+              Backend & ETL
+            </span>
+            <h3 class="text-lg font-bold mt-2 mb-2 text-slate-900 dark:text-white"
+                data-es="Pipeline de Datos y Monitoreo de KPIs" data-en="Data Pipeline & KPI Monitoring">
+              Pipeline de Datos y Monitoreo de KPIs
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed"
+               data-es="Flujos automatizados en Python, SQL y Power Automate para extraer, transformar y consolidar información operativa, alimentando tableros interactivos en Power BI en tiempo real."
+               data-en="Automated Python, SQL, and Power Automate pipelines to extract, transform, and consolidate operational metrics feeding real-time Power BI dashboards.">
+              Flujos automatizados en Python, SQL y Power Automate para extraer, transformar y consolidar información operativa, alimentando tableros interactivos en Power BI en tiempo real.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">Python</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">SQL</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">Power Automate</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">Power BI</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400"
+                  data-es="Analítica de Datos" data-en="Data Analytics">
+              Analítica de Datos
+            </span>
+            <h3 class="text-lg font-bold mt-2 mb-2 text-slate-900 dark:text-white"
+                data-es="Análisis Exploratorio & Estadística (TripleTen)" data-en="Exploratory Analysis & Stats (TripleTen)">
+              Análisis Exploratorio & Estadística (TripleTen)
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4 leading-relaxed"
+               data-es="Limpieza de datos, validación de calidad y análisis enfocado en preguntas de negocio para identificar patrones, cuellos de botella y oportunidades de mejora."
+               data-en="Data cleaning, quality validation, and business-driven analysis to uncover patterns, bottlenecks, and measurable improvement opportunities.">
+              Limpieza de datos, validación de calidad y análisis enfocado en preguntas de negocio para identificar patrones, cuellos de botella y oportunidades de mejora.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">Python</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">SQL</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">ETL</span>
+            <span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-800">KPIs</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience & Awards -->
+    <section id="experiencia" class="py-12 border-t border-slate-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold mb-6 text-slate-900 dark:text-white" data-es="Trayectoria y Reconocimientos" data-en="Experience & Awards">Trayectoria y Reconocimientos</h2>
+
+      <div class="space-y-6">
+        <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-3">
+            <div>
+              <h3 class="font-bold text-lg text-slate-900 dark:text-white"
+                  data-es="Consultor de TI e Integración de Sistemas (Backend y Datos)"
+                  data-en="IT & Systems Integration Consultant (Backend & Data Solutions)">
+                Consultor de TI e Integración de Sistemas (Backend y Datos)
+              </h3>
+              <p class="text-sm text-blue-600 dark:text-blue-400 font-medium">Mabe MPT Electrónica • Querétaro, Qro.</p>
+            </div>
+            <span class="text-xs font-medium text-slate-500 dark:text-slate-400"
+                  data-es="Junio 2018 – Actualidad" data-en="June 2018 – Present">
+              Junio 2018 – Actualidad
+            </span>
+          </div>
+          <ul class="list-disc list-inside space-y-1.5 text-sm text-slate-600 dark:text-slate-300">
+            <li data-es="Diseño, administración y optimización de bases de datos relacionales SQL."
+                data-en="Architected, administered, and optimized relational SQL databases.">
+              Diseño, administración y optimización de bases de datos relacionales SQL.
+            </li>
+            <li data-es="Integración de datos de sistemas aislados con Ignition y HighByte en apoyo a SAP MES."
+                data-en="Integrated isolated system data with Ignition and HighByte supporting SAP MES implementations.">
+              Integración de datos de sistemas aislados con Ignition y HighByte en apoyo a SAP MES.
+            </li>
+            <li data-es="Automatización de flujos y procesos backend con Python, SQL y Power Automate."
+                data-en="Built automated data pipelines and backend workflows using Python, SQL, and Power Automate.">
+              Automatización de flujos y procesos backend con Python, SQL y Power Automate.
+            </li>
+            <li data-es="Pruebas funcionales (Integración, Regresión, Cordura y UAT) bajo estándares ISO 9001."
+                data-en="Executed QA test suites (Integration, Regression, Sanity, UAT) under ISO 9001 standards.">
+              Pruebas funcionales (Integración, Regresión, Cordura y UAT) bajo estándares ISO 9001.
+            </li>
+          </ul>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs font-semibold text-blue-600 dark:text-blue-400">2024 • Mabe Global</p>
+            <h4 class="font-bold mt-1 text-slate-900 dark:text-white"
+                data-es="Primer Lugar a Nivel Global" data-en="First Place Worldwide">
+              Primer Lugar a Nivel Global
+            </h4>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1"
+               data-es="Programa Global de Buenas Prácticas por el proyecto “Implementación de almacenes inteligentes”."
+               data-en="Global Best Practices Program for the “Smart Warehouse Implementation” project.">
+              Programa Global de Buenas Prácticas por el proyecto “Implementación de almacenes inteligentes”.
+            </p>
+          </div>
+          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs font-semibold text-blue-600 dark:text-blue-400">2023 • Universidad Mabe</p>
+            <h4 class="font-bold mt-1 text-slate-900 dark:text-white"
+                data-es="Premio al Mejor Instructor" data-en="Best Instructor Award">
+              Premio al Mejor Instructor
+            </h4>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1"
+               data-es="Excelencia en capacitación técnica, adopción de sistemas y transferencia de conocimiento."
+               data-en="Recognized for excellence in technical training and systems onboarding.">
+              Excelencia en capacitación técnica, adopción de sistemas y transferencia de conocimiento.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section id="habilidades" class="py-12 border-t border-slate-200 dark:border-slate-800 grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white" data-es="Habilidades Técnicas" data-en="Technical Skills">Habilidades Técnicas</h2>
+        <div class="space-y-4 text-sm">
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white mb-1.5" data-es="Lenguajes y Backend" data-en="Languages & Backend">Lenguajes y Backend</h3>
+            <p class="text-slate-600 dark:text-slate-400">Python, Java, JavaScript, SQL, Bash</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white mb-1.5" data-es="Datos e Industria 4.0 (IIoT)" data-en="Data Engineering & Industry 4.0 (IIoT)">Datos e Industria 4.0 (IIoT)</h3>
+            <p class="text-slate-600 dark:text-slate-400">SQL Server, ETL, Ignition (SCADA/IIoT), HighByte (Industrial DataOps), SAP MES, Power BI, Power Automate</p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white mb-1.5" data-es="Web, Arquitectura y QA" data-en="Web, Architecture & QA">Web, Arquitectura y QA</h3>
+            <p class="text-slate-600 dark:text-slate-400"
+               data-es="Desarrollo Web, Integración de Sistemas y APIs, Pruebas QA (Integración/Regresión/UAT), Ciberseguridad, ISO 9001"
+               data-en="Web Development, System & API Integrations, QA Testing (Integration/Regression/UAT), Cybersecurity, ISO 9001">
+              Desarrollo Web, Integración de Sistemas y APIs, Pruebas QA (Integración/Regresión/UAT), Ciberseguridad, ISO 9001
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white" data-es="Educación y Certificaciones" data-en="Education & Training">Educación y Certificaciones</h2>
+        <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300">
+          <li>
+            <strong class="text-slate-900 dark:text-white block">TripleTen</strong>
+            <span data-es="Bootcamp en Analista de Datos (En curso, previsto mayo 2027)"
+                  data-en="Data Analyst Bootcamp (In progress, expected May 2027)">
+              Bootcamp en Analista de Datos (En curso, previsto mayo 2027)
+            </span>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white block">ITSOEH (2018)</strong>
+            <span data-es="Ingeniería en TI: Ciberseguridad y Hacking Ético"
+                  data-en="B.S. in Information Technology: Cybersecurity and Ethical Hacking">
+              Ingeniería en TI: Ciberseguridad y Hacking Ético
+            </span>
+          </li>
+          <li>
+            <strong class="text-slate-900 dark:text-white block">CECyTEH (2014)</strong>
+            <span data-es="Técnico en Soporte y Mantenimiento de Equipos de Cómputo"
+                  data-en="Technical Degree in Computer Equipment Support and Maintenance">
+              Técnico en Soporte y Mantenimiento de Equipos de Cómputo
+            </span>
+          </li>
+          <li class="pt-2">
+            <strong class="text-slate-900 dark:text-white" data-es="Idiomas:" data-en="Languages:">Idiomas:</strong>
+            <span data-es=" Español (Nativo), Inglés (B1–B2 en curso, Berlitz)"
+                  data-en=" Spanish (Native), English (B1–B2 in progress, Berlitz)">
+              Español (Nativo), Inglés (B1–B2 en curso, Berlitz)
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contacto" class="py-12 border-t border-slate-200 dark:border-slate-800">
+      <div class="p-8 rounded-2xl bg-slate-900 text-white dark:bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-bold mb-2" data-es="¿Hablamos de tu próximo proyecto?" data-en="Let's talk about your next project">¿Hablamos de tu próximo proyecto?</h2>
+          <p class="text-slate-300 text-sm">portillooliver8@gmail.com • +52 442 544 3625</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:portillooliver8@gmail.com"
+             class="px-5 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 font-semibold text-sm transition"
+             data-es="Enviar correo" data-en="Send email">
+            Enviar correo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 text-center text-xs text-slate-500 dark:text-slate-400">
+    © 2026 Oliver Francisco Portillo González
+  </footer>
+
+  <script>
+    // Dark Mode
+    const themeToggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      html.classList.add('dark');
+      themeToggle.textContent = '☀️';
+    }
+    themeToggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      themeToggle.textContent = html.classList.contains('dark') ? '☀️' : '🌙';
+    });
+
+    // Language Toggle (ES / EN)
+    const langToggle = document.getElementById('langToggle');
+    const cvLink = document.getElementById('cvLink');
+    let currentLang = 'es';
+    const cvUrls = {
+      es: 'https://drive.google.com/file/d/1UNVYrtjf7jw65-H_bleIGamQgfrdcTgq/view',
+      en: 'https://drive.google.com/file/d/10xEJi4C8YvgG6vsFkXPWBBfkvbY_nHWi/view'
+    };
+
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'es' ? 'en' : 'es';
+      langToggle.textContent = currentLang === 'es' ? 'EN' : 'ES';
+      html.lang = currentLang;
+      cvLink.href = cvUrls[currentLang];
+      document.querySelectorAll('[data-es]').forEach(el => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+    });
+  </script>
+</body>
+</html>
